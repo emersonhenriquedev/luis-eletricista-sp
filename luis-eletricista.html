@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luís Eletricista Residencial em Campinas - SP | 4,9★ no Google</title>
+    <meta name="description"
+        content="Luís Eletricista Residencial (Luís Fabiano Roque) em Campinas - SP. Nota 4,9 com 95 avaliações no Google. Aterramento, QDC, ar-condicionado 220v, iluminação, chuveiro elétrico e reformas.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0F1115',
+                        cardBg: '#1A1D24',
+                        cardHover: '#222630',
+                        electric: '#FACC15',
+                        electricHover: '#EAB308',
+                        whatsapp: '#25D366',
+                        whatsappHover: '#20BD5A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-darkBg text-gray-100 font-sans antialiased selection:bg-electric selection:text-darkBg">
+
+    <!-- Cabeçalho Fixo -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-darkBg/95 backdrop-blur-md border-b border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div
+                        class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-darkBg border-2 border-electric flex items-center justify-center shadow-lg shadow-electric/10 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6 text-electric" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-white font-extrabold text-base sm:text-xl leading-none tracking-tight">
+                            LUÍS <span class="text-electric">ELETRICISTA</span>
+                        </span>
+                        <span class="text-[11px] sm:text-xs text-gray-400 font-medium tracking-wider uppercase mt-0.5">
+                            Residencial • Campinas - SP
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+                    <a href="#sobre" class="hover:text-electric transition-colors">Sobre</a>
+                    <a href="#trabalhos" class="hover:text-electric transition-colors">Trabalhos</a>
+                    <a href="#avaliacoes" class="hover:text-electric transition-colors">Avaliações</a>
+                    <a href="#servicos" class="hover:text-electric transition-colors">Serviços</a>
+                    <a href="#orcamento" class="hover:text-electric transition-colors">Orçamento</a>
+                </nav>
+
+                <!-- Botões Header -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="tel:+5519987183618"
+                        class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-electric/40 bg-electric/10 text-electric hover:bg-electric hover:text-darkBg font-bold text-xs sm:text-sm transition-all">
+                        (19) 98718-3618
+                    </a>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Vi%20seu%20site%20e%20preciso%20de%20um%20or%C3%A7amento%20para%20servi%C3%A7o%20el%C3%A9trico%20em%20Campinas."
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-3.5 sm:px-5 py-2.5 rounded-xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-extrabold text-xs sm:text-sm shadow-lg shadow-whatsapp/20 transition-all active:scale-95">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative pt-28 pb-14 sm:pt-36 sm:pb-20 overflow-hidden">
+        <div
+            class="absolute top-20 left-1/2 -translate-x-1/2 w-[500px] sm:w-[800px] h-[300px] bg-electric/10 blur-[120px] rounded-full pointer-events-none">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Coluna Texto -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 mb-6">
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-cardBg border border-electric/30 text-electric text-xs font-bold">
+                            ⚡ Atendimento Rápido
+                        </span>
+                    </div>
+
+                    <h1
+                        class="text-3xl sm:text-5xl lg:text-[50px] font-black text-white leading-[1.12] tracking-tight mb-6">
+                        Eletricista Residencial em <span class="text-electric">Campinas - SP</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-300 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Serviços elétricos residenciais completos com <strong>segurança, capricho e preço justo</strong>.
+                        Instalação de QDC, aterramento, circuito 220v para ar-condicionado, chuveiro elétrico,
+                        iluminação, ventiladores e reformas de instalações antigas.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-6">
+                        <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Vi%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20em%20Campinas."
+                            target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-black text-base sm:text-lg shadow-xl shadow-whatsapp/25 transition-all hover:-translate-y-0.5 active:scale-95">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                            </svg>
+                            Chamar no WhatsApp
+                        </a>
+
+                        <a href="tel:+5519987183618"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-cardBg hover:bg-cardHover border border-gray-700 text-white font-bold text-base sm:text-lg transition-all">
+                            Ligar Agora
+                        </a>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-gray-400">
+                        Vila Proost de Souza e toda Campinas - SP • Orçamento rápido e sem compromisso
+                    </p>
+                </div>
+
+                <!-- Coluna Visual -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl overflow-hidden bg-cardBg border border-electric/30 shadow-2xl">
+                        <img src="luis-perfil.png"
+                            alt="Luís Fabiano Roque - Eletricista Residencial em Campinas"
+                            class="w-full h-80 sm:h-96 object-cover object-top" />
+                        <div class="p-5 flex items-center justify-between border-t border-gray-800">
+                            <div>
+                                <p class="text-white font-extrabold text-sm">Luís Fabiano Roque</p>
+                                <p class="text-gray-400 text-xs">R. Monsenhor Agnaldo José Gonçalves, 318</p>
+                            </div>
+                            <span
+                                class="px-3 py-1 rounded-full bg-electric text-darkBg font-extrabold text-xs uppercase">
+                                Campinas
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAIXA DE DESTAQUE AMARELA -->
+    <section class="bg-electric text-darkBg py-4">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3 text-center sm:text-left">
+                <span class="text-2xl font-black">⚡</span>
+                <div>
+                    <p class="font-black text-base sm:text-lg leading-tight">Precisa de um eletricista de confiança em
+                        Campinas?</p>
+                    <p class="text-xs sm:text-sm font-medium opacity-90">Instalações, manutenções e reparos residenciais
+                        com segurança e agilidade.</p>
+                </div>
+            </div>
+            <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20de%20um%20eletricista%20em%20Campinas."
+                target="_blank" rel="noopener noreferrer"
+                class="shrink-0 px-6 py-2.5 rounded-xl bg-darkBg hover:bg-gray-900 text-electric font-extrabold text-sm transition-all">
+                Pedir Orçamento no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. DIFERENCIAIS TÉCNICOS -->
+    <section class="py-16 sm:py-20 bg-cardBg/40 border-b border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-black text-white">Diferenciais Técnicos</h2>
+                <p class="text-gray-400 text-sm mt-2">Segurança, organização e transparência em cada serviço executado
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-3xl bg-cardBg border border-gray-800 text-center">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center mx-auto mb-4 font-bold">
+                        ★
+                    </div>
+                    <h3 class="text-white font-extrabold text-base mb-1">4,9 Estrelas no Google</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">95 avaliações reais de clientes satisfeitos em
+                        Campinas.</p>
+                </div>
+                <div class="p-6 rounded-3xl bg-cardBg border border-gray-800 text-center">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center mx-auto mb-4 font-bold">
+                        🛡️
+                    </div>
+                    <h3 class="text-white font-extrabold text-base mb-1">Segurança em Primeiro Lugar</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Dimensionamento correto de disjuntores, QDC e
+                        aterramento.</p>
+                </div>
+                <div class="p-6 rounded-3xl bg-cardBg border border-gray-800 text-center">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center mx-auto mb-4 font-bold">
+                        ⚡
+                    </div>
+                    <h3 class="text-white font-extrabold text-base mb-1">Agilidade e Capricho</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Execução rápida, limpa e com excelente acabamento.
+                    </p>
+                </div>
+                <div class="p-6 rounded-3xl bg-cardBg border border-gray-800 text-center">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center mx-auto mb-4 font-bold">
+                        ✓
+                    </div>
+                    <h3 class="text-white font-extrabold text-base mb-1">Preço Justo</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Atendimento direto, transparente e com ótimo
+                        custo-benefício.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SOBRE O PROFISSIONAL -->
+    <section id="sobre" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl overflow-hidden bg-cardBg border border-gray-800 shadow-2xl">
+                        <img src="luis-perfil.png"
+                            alt="Luís Fabiano Roque - Eletricista Residencial em Campinas"
+                            class="w-full h-80 sm:h-96 object-cover object-top" />
+                    </div>
+                </div>
+                <div class="lg:col-span-7">
+                    <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Sobre o
+                        Profissional</span>
+                    <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                        Olá, sou o <span class="text-electric">Luís Fabiano Roque</span>
+                    </h2>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-4">
+                        Atuo como <strong>Eletricista Residencial em Campinas - SP</strong>, oferecendo atendimento
+                        direto, sem intermediários, com foco total em qualidade, segurança e confiança em cada
+                        residência atendida.
+                    </p>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed mb-6">
+                        Seja para pequenos reparos como troca de tomadas, chuveiro ou torneira elétrica, até projetos
+                        maiores como reforma de instalação antiga, montagem de QDC e novo circuito 220v para
+                        ar-condicionado, o compromisso é entregar um serviço bem feito e duradouro.
+                    </p>
+
+                    <div class="p-5 rounded-2xl bg-cardBg border border-electric/30 mb-6">
+                        <p class="text-electric font-bold text-sm mb-1">⚡ Atendimento em Campinas - SP</p>
+                        <p class="text-gray-300 text-xs sm:text-sm">
+                            Baseado na <strong>Vila Proost de Souza</strong> (R. Monsenhor Agnaldo José Gonçalves, 318 -
+                            CEP 13033-690). Aberto até às 17:00.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Quero%20falar%20sobre%20um%20servi%C3%A7o%20el%C3%A9trico%20em%20Campinas."
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-extrabold text-sm transition-all">
+                            Chamar o Luís no WhatsApp
+                        </a>
+                        <a href="https://www.instagram.com/luis.eletricista.campinas.sp/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-cardBg hover:bg-cardHover border border-gray-700 text-white font-bold text-sm transition-all">
+                            Instagram @luis.eletricista.campinas.sp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. TRABALHOS REALIZADOS -->
+    <section id="trabalhos" class="py-16 sm:py-24 bg-cardBg/40 border-y border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Portfólio</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                    Trabalhos Realizados
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Confira alguns projetos concluídos com segurança, organização e acabamento impecável.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="qdc.png" alt="Montagem de Quadro de Distribuição de Circuitos (QDC)"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                    </div>
+                    <figcaption class="p-4">
+                        <h3 class="text-white font-bold text-sm">Quadro de Distribuição (QDC)</h3>
+                        <p class="text-gray-400 text-xs mt-1">Organização de disjuntores e circuitos.</p>
+                    </figcaption>
+                </figure>
+
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="iluminacao-externa.png" alt="Iluminação externa com arandelas e refletores em área de piscina"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                    </div>
+                    <figcaption class="p-4">
+                        <h3 class="text-white font-bold text-sm">Iluminação Externa</h3>
+                        <p class="text-gray-400 text-xs mt-1">Arandelas e refletores em área de lazer.</p>
+                    </figcaption>
+                </figure>
+
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="ventilador-teto.png" alt="Instalação de ventilador de teto residencial com luminária"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                    </div>
+                    <figcaption class="p-4">
+                        <h3 class="text-white font-bold text-sm">Ventilador de Teto</h3>
+                        <p class="text-gray-400 text-xs mt-1">Instalação elétrica e acabamento limpo.</p>
+                    </figcaption>
+                </figure>
+
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="conexoes-aterramento.png" alt="Conexão elétrica segura com aterramento e cabos identificados"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                    </div>
+                    <figcaption class="p-4">
+                        <h3 class="text-white font-bold text-sm">Conexões e Aterramento</h3>
+                        <p class="text-gray-400 text-xs mt-1">Padrão seguro e revisão de fiação.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. AVALIAÇÕES DO GOOGLE -->
+    <section id="avaliacoes" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Google • 4,9 ★ (95
+                    Avaliações)</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                    O que os clientes dizem
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Avaliação 1 -->
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-electric text-sm mb-3">★★★★★</div>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            "Profissional de alto gabarito e confiança. Vou fazer mais trabalhos com ele."
+                        </p>
+                    </div>
+                    <div>
+                        <p class="text-white font-bold text-sm">sergiumx</p>
+                        <p class="text-gray-500 text-xs">Luminárias, tomadas e interruptores</p>
+                    </div>
+                </div>
+
+                <!-- Avaliação 2 -->
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-electric text-sm mb-3">★★★★★</div>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            "Excelente profissional!! Realizou serviços como: instalação de tomadas, interruptores,
+                            chuveiro, troca completa de disjuntores e plafons. Tudo de forma muito rápida, caprichosa e
+                            com excelente valor."
+                        </p>
+                    </div>
+                    <p class="text-white font-bold text-sm">Alexandre Junior</p>
+                </div>
+
+                <!-- Avaliação 3 -->
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-electric text-sm mb-3">★★★★★</div>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            "Sr Luiz, muito prestativo, rápido e prestou o serviço com excelência e preço justo! Super
+                            recomendo!!!"
+                        </p>
+                    </div>
+                    <p class="text-white font-bold text-sm">Simone Amaro</p>
+                </div>
+
+                <!-- Avaliação 4 -->
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-electric text-sm mb-3">★★★★★</div>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            "Luiz eletricista, é um ótimo profissional de extrema confiança, eu indico para instalação
+                            completa de uma residência e pequenos reparos também, eu indico."
+                        </p>
+                    </div>
+                    <p class="text-white font-bold text-sm">Edio Nogueira</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. NOSSOS SERVIÇOS -->
+    <section id="servicos" class="py-16 sm:py-24 bg-cardBg/40 border-y border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Soluções
+                    Residenciais</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                    Nossos Serviços
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Do reparo rápido à reforma completa da instalação elétrica da sua casa.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-white mb-3">QDC, Disjuntores e Painéis</h3>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5">
+                            <li>• Quadro de Distribuição de Circuitos (QDC)</li>
+                            <li>• Troca e manutenção de disjuntores</li>
+                            <li>• Reparo, troca ou upgrade de painel elétrico</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20de%20or%C3%A7amento%20para%20QDC%20/%20Disjuntores."
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-electric font-bold text-sm hover:underline">Solicitar orçamento →</a>
+                </div>
+
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-white mb-3">Ar-Condicionado e Aterramento</h3>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5">
+                            <li>• Ar-condicionado: novo circuito 220v</li>
+                            <li>• A/C residencial</li>
+                            <li>• Instalação de aterramento</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20de%20novo%20circuito%20220v%20/%20aterramento."
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-electric font-bold text-sm hover:underline">Solicitar orçamento →</a>
+                </div>
+
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-white mb-3">Iluminação e Ventiladores</h3>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5">
+                            <li>• Spots de sobrepor, arandelas, lustres e pendentes</li>
+                            <li>• Instalação de luminárias e plafons</li>
+                            <li>• Instalação de ventiladores e relé fotocélula</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Quero%20or%C3%A7ar%20instala%C3%A7%C3%A3o%20de%20ilumina%C3%A7%C3%A3o%20/%20ventilador."
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-electric font-bold text-sm hover:underline">Solicitar orçamento →</a>
+                </div>
+
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-white mb-3">Chuveiro e Torneira Elétrica</h3>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5">
+                            <li>• Instalação e troca de chuveiro elétrico</li>
+                            <li>• Instalação de torneira elétrica</li>
+                            <li>• Revisão segura de conexões</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20instalar%20chuveiro%20ou%20torneira%20el%C3%A9trica."
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-electric font-bold text-sm hover:underline">Solicitar orçamento →</a>
+                </div>
+
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-white mb-3">Tomadas e Interruptores</h3>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5">
+                            <li>• Instalação de tomadas e interruptores</li>
+                            <li>• Realocação de pontos elétricos</li>
+                            <li>• Reparo e substituição</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20de%20servi%C3%A7o%20em%20tomadas%20/%20interruptores."
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-electric font-bold text-sm hover:underline">Solicitar orçamento →</a>
+                </div>
+
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-white mb-3">Reformas e Inspeções</h3>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5">
+                            <li>• Reforma de instalação elétrica antiga</li>
+                            <li>• Restauração e reparo de fiação elétrica</li>
+                            <li>• Inspeções elétricas residenciais</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20de%20inspe%C3%A7%C3%A3o%20/%20reforma%20el%C3%A9trica."
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-electric font-bold text-sm hover:underline">Solicitar orçamento →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. ÁREA DE ATENDIMENTO -->
+    <section class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-cardBg border border-gray-800 p-7 sm:p-10 text-center max-w-3xl mx-auto">
+                <span class="text-electric font-bold text-xs uppercase tracking-widest">Localização</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-white mt-2 mb-3">Área de Atendimento</h2>
+                <p class="text-gray-300 text-sm sm:text-base mb-2">
+                    <strong>Campinas - SP</strong> • Vila Proost de Souza e região
+                </p>
+                <p class="text-gray-400 text-sm mb-4">
+                    R. Monsenhor Agnaldo José Gonçalves, 318 - Vila Proost de Souza, Campinas - SP, 13033-690
+                </p>
+                <span
+                    class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
+                    ● Aberto • Fecha às 17:00
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. GERADOR DE ORÇAMENTO -->
+    <section id="orcamento" class="py-16 sm:py-24 bg-cardBg/40 border-t border-gray-800/80">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-cardBg border border-electric/30 p-7 sm:p-10 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Orçamento
+                        Rápido</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-2">
+                        Preencha e envie direto no WhatsApp
+                    </h2>
+                </div>
+
+                <form id="formOrcamento" class="space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-1.5" for="nome">Seu Nome</label>
+                            <input type="text" id="nome" required placeholder="Ex.: Maria Oliveira"
+                                class="w-full px-4 py-3 rounded-xl bg-darkBg border border-gray-700 text-white focus:border-electric focus:outline-none text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-1.5" for="bairro">Bairro em
+                                Campinas</label>
+                            <input type="text" id="bairro" required placeholder="Ex.: Vila Proost de Souza..."
+                                class="w-full px-4 py-3 rounded-xl bg-darkBg border border-gray-700 text-white focus:border-electric focus:outline-none text-sm" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 mb-1.5" for="servico">Serviço
+                            Desejado</label>
+                        <select id="servico"
+                            class="w-full px-4 py-3 rounded-xl bg-darkBg border border-gray-700 text-white focus:border-electric focus:outline-none text-sm">
+                            <option value="QDC / Disjuntores / Painel Elétrico">QDC / Disjuntores / Painel Elétrico
+                            </option>
+                            <option value="Ar-condicionado (novo circuito 220v)">Ar-condicionado (novo circuito 220v)
+                            </option>
+                            <option value="Aterramento">Aterramento</option>
+                            <option value="Chuveiro ou Torneira Elétrica">Chuveiro ou Torneira Elétrica</option>
+                            <option value="Luminárias / Spots / Lustres / Pendentes">Luminárias / Spots / Lustres /
+                                Pendentes</option>
+                            <option value="Ventilador de Teto / Relé Fotocélula">Ventilador de Teto / Relé Fotocélula
+                            </option>
+                            <option value="Tomadas e Interruptores">Tomadas e Interruptores</option>
+                            <option value="Reforma de Instalação Antiga / Inspeção">Reforma de Instalação Antiga /
+                                Inspeção</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 mb-1.5" for="detalhes">Mensagem
+                            (opcional)</label>
+                        <textarea id="detalhes" rows="3" placeholder="Conte brevemente o que você precisa..."
+                            class="w-full px-4 py-3 rounded-xl bg-darkBg border border-gray-700 text-white focus:border-electric focus:outline-none text-sm"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full inline-flex items-center justify-center gap-2 py-4 rounded-2xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-black text-base transition-all shadow-lg shadow-whatsapp/20">
+                        Enviar pelo WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="py-10 bg-darkBg border-t border-gray-800 text-center text-gray-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 space-y-1.5">
+            <p class="text-white font-extrabold text-base">
+                LUÍS <span class="text-electric">ELETRICISTA</span> RESIDENCIAL
+            </p>
+            <p>Luís Fabiano Roque • Campinas - SP • Nota 4,9★ (95 avaliações no Google)</p>
+            <p>R. Monsenhor Agnaldo José Gonçalves, 318 - Vila Proost de Souza, 13033-690</p>
+            <p class="pt-1">
+                WhatsApp:
+                <a href="https://wa.me/5519987183618" target="_blank" rel="noopener noreferrer"
+                    class="text-electric hover:underline font-semibold">(19) 98718-3618</a>
+                • Instagram:
+                <a href="https://www.instagram.com/luis.eletricista.campinas.sp/" target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-electric hover:underline font-semibold">@luis.eletricista.campinas.sp</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5519987183618?text=Ol%C3%A1%20Lu%C3%ADs!%20Preciso%20de%20um%20eletricista%20em%20Campinas."
+        target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"
+        class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-whatsapp hover:bg-whatsappHover text-darkBg flex items-center justify-center shadow-2xl shadow-whatsapp/40 hover:scale-105 transition-transform">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+            <path
+                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+        </svg>
+    </a>
+
+    <!-- Script do Formulário -->
+    <script>
+        document.getElementById('formOrcamento').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value.trim();
+            const bairro = document.getElementById('bairro').value.trim();
+            const servico = document.getElementById('servico').value;
+            const detalhes = document.getElementById('detalhes').value.trim();
+
+            let mensagem = `Olá Luís! Vim pelo seu site e gostaria de um orçamento.
+
+`;
+            mensagem += `*Nome:* ${nome}
+`;
+            mensagem += `*Bairro:* ${bairro}
+`;
+            mensagem += `*Serviço:* ${servico}
+`;
+            if (detalhes) {
+                mensagem += `*Detalhes:* ${detalhes}
+`;
+            }
+
+            const url = `https://wa.me/5519987183618?text=${encodeURIComponent(mensagem)}`;
+            window.open(url, '_blank');
+        });
+    </script>
+</body>
+
+</html>
